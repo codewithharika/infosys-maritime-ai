@@ -130,6 +130,3 @@ The project was developed collaboratively, with each team member contributing to
 | 4 | Sneha Tripathi | Model fine-tuning and performance improvement. |
 | 5 | Alisetti Ranga Triveni | Project presentation (PPT) preparation. |
 
----
-**Project:** FreightQuote AI  
-**Domain:** Artificial Intelligence | Machine Learning | Maritime Logistics  
