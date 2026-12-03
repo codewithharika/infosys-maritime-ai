@@ -81,33 +81,33 @@ The following screenshots demonstrate the user interface and major functionaliti
 
 Add your screenshots inside a folder named `screenshots` in your GitHub repository.
 
-### 1. Dashboard
+### 1. Login page
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Login_page.png)
 
-### 2. Freight Pricing
+### 2. Teach copilot
 
-![Freight Pricing](screenshots/freight-pricing.png)
+![Freight Pricing](screenshots/Teach_copilot.png)
 
-### 3. Route Optimization
+### 3. AI copilot
 
-![Route Optimization](screenshots/route-optimization.png)
+![Route Optimization](screenshots/AI_copilot.png)
 
-### 4. AI Copilot
+### 4. Tuned answer
 
-![AI Copilot](screenshots/ai-copilot.png)
+![AI Copilot](screenshots/Tuned_ans.png)
 
-### 5. Weather Monitoring
+### 5. AI status
 
-![Weather Monitoring](screenshots/weather-monitoring.png)
+![Weather Monitoring](screenshots/AI_status.png)
 
-### 6. Vessel Tracking
+### 6. Hardware mode
 
-![Vessel Tracking](screenshots/vessel-tracking.png)
+![Vessel Tracking](screenshots/Hardware_mode.png)
 
-### 7. Reports and Analytics
+### 7. Docker
 
-![Reports and Analytics](screenshots/reports.png)
+![Reports and Analytics](screenshots/Docker.png)
 
 
 ## 🚀 Project Outcome
