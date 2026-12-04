@@ -47,7 +47,7 @@ services:
       DIGEST_EVERY_H: ${DIGEST_EVERY_H:-24}
       # --- optional integrations (leave empty to keep them off)
       EMAIL_ID: gollapelliharika04@gmail.com
-      EMAIL_PASSWORD: aejp svzf dgzy hogc
+      EMAIL_PASSWORD: xxxx xxxx xxxx xxxx
       ALERT_EMAIL_TO: ${ALERT_EMAIL_TO:-}
       SLACK_WEBHOOK_URL: ${SLACK_WEBHOOK_URL:-}
       TEAMS_WEBHOOK_URL: ${TEAMS_WEBHOOK_URL:-}
