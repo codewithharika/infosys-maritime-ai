@@ -299,4 +299,12 @@ Add screenshots of the major application modules below.
 
 ---
 
+## 🙏 Acknowledgements
+
+We sincerely express our gratitude to our project mentor, **Mohamedsipli M.**, for his continuous guidance, valuable feedback, encouragement, and support throughout the development of FreightQuote AI.
+
+We also thank **Infosys Springboard** for providing us with this opportunity to gain practical experience and enhance our technical skills through real-world project development.
+
+---
+
 ### Building Smarter Maritime Logistics with Agentic AI 🚢
